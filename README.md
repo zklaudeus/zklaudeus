@@ -59,7 +59,7 @@ Soy un **Full Stack Developer** apasionado por la fusión entre la disciplina tr
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claudioach)
-[![Portfolio](https://img.shields.io/badge/Portfolio-E63946?style=for-the-badge&logo=ko-fi&logoColor=white)](https://zklaudeus.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-E63946?style=for-the-badge&logo=ko-fi&logoColor=white)](https://www.klaudev.com/)
 
 
 </div>
